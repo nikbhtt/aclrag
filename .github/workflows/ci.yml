@@ -1,0 +1,27 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.10", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - run: pip install -e ".[dev]"
+      - run: pytest -q
+      - name: Stale index must fail the gates, rebuilt index must pass
+        run: |
+          cd examples
+          python make_examples.py
+          aclrag index docs_at_index_time.json --out index.json --max-words 40 --overlap 8
+          set +e
+          aclrag drift index.json docs.json users.json --json drift.ci.json; test $? -eq 1 || exit 1
+          aclrag leaktest index.json docs.json users.json queries.txt --json stale.ci.json; test $? -eq 1 || exit 1
+          set -e
+          aclrag index docs.json --out index.json --max-words 40 --overlap 8
+          aclrag drift index.json docs.json users.json --json drift.ok.json
+          aclrag leaktest index.json docs.json users.json queries.txt --json fresh.ci.json
