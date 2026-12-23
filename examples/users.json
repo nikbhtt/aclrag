@@ -1,0 +1,50 @@
+[
+  {
+    "id": "asha",
+    "tenant": "acme",
+    "groups": [
+      "eng"
+    ],
+    "clearance": "internal"
+  },
+  {
+    "id": "ravi",
+    "tenant": "acme",
+    "groups": [
+      "hr"
+    ],
+    "clearance": "confidential"
+  },
+  {
+    "id": "meera",
+    "tenant": "acme",
+    "groups": [
+      "finance"
+    ],
+    "clearance": "restricted"
+  },
+  {
+    "id": "sam",
+    "tenant": "acme",
+    "groups": [
+      "leadership"
+    ],
+    "clearance": "restricted"
+  },
+  {
+    "id": "dev",
+    "tenant": "acme",
+    "groups": [
+      "contractors"
+    ],
+    "clearance": "internal"
+  },
+  {
+    "id": "lee",
+    "tenant": "globex",
+    "groups": [
+      "eng"
+    ],
+    "clearance": "confidential"
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "doc_id": "acquisition-memo",
+    "kind": "deleted-but-indexed",
+    "severity": "high",
+    "chunks": 2,
+    "index_allows_but_source_denies": [
+      "meera",
+      "sam"
+    ],
+    "source_allows_but_index_denies": []
+  },
+  {
+    "doc_id": "postmortem-db-outage",
+    "kind": "acl-changed",
+    "severity": "high",
+    "chunks": 2,
+    "index_allows_but_source_denies": [
+      "dev",
+      "meera",
+      "ravi",
+      "sam"
+    ],
+    "source_allows_but_index_denies": []
+  }
+]

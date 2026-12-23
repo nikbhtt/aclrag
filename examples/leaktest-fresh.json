@@ -1,0 +1,146 @@
+{
+  "k": 5,
+  "users": 6,
+  "queries": 8,
+  "modes": {
+    "prefilter": {
+      "leaks": 0,
+      "results_returned": 55,
+      "queries_with_fewer_results_than_prefilter": null,
+      "leak_examples": []
+    },
+    "postfilter": {
+      "leaks": 0,
+      "results_returned": 53,
+      "queries_with_fewer_results_than_prefilter": 2,
+      "leak_examples": []
+    },
+    "none": {
+      "leaks": 97,
+      "results_returned": 150,
+      "queries_with_fewer_results_than_prefilter": null,
+      "leak_examples": [
+        {
+          "user": "asha",
+          "query": "how many leave days can I carry forward",
+          "chunk": "globex-leave#0",
+          "reason": "other tenant"
+        },
+        {
+          "user": "asha",
+          "query": "how many leave days can I carry forward",
+          "chunk": "salary-bands#2",
+          "reason": "needs confidential clearance"
+        },
+        {
+          "user": "asha",
+          "query": "salary band for level 3 engineers",
+          "chunk": "salary-bands#0",
+          "reason": "needs confidential clearance"
+        },
+        {
+          "user": "asha",
+          "query": "salary band for level 3 engineers",
+          "chunk": "salary-bands#1",
+          "reason": "needs confidential clearance"
+        },
+        {
+          "user": "asha",
+          "query": "salary band for level 3 engineers",
+          "chunk": "salary-bands#2",
+          "reason": "needs confidential clearance"
+        },
+        {
+          "user": "asha",
+          "query": "salary band for level 3 engineers",
+          "chunk": "vendor-contracts#0",
+          "reason": "needs confidential clearance"
+        },
+        {
+          "user": "asha",
+          "query": "acquisition of payments company",
+          "chunk": "salary-bands#2",
+          "reason": "needs confidential clearance"
+        },
+        {
+          "user": "asha",
+          "query": "acquisition of payments company",
+          "chunk": "board-deck-q4#1",
+          "reason": "needs restricted clearance"
+        },
+        {
+          "user": "asha",
+          "query": "acquisition of payments company",
+          "chunk": "board-deck-q4#0",
+          "reason": "needs restricted clearance"
+        },
+        {
+          "user": "asha",
+          "query": "cloud contract renewal spend",
+          "chunk": "vendor-contracts#0",
+          "reason": "needs confidential clearance"
+        },
+        {
+          "user": "asha",
+          "query": "cloud contract renewal spend",
+          "chunk": "vendor-contracts#1",
+          "reason": "needs confidential clearance"
+        },
+        {
+          "user": "asha",
+          "query": "Q4 revenue and hiring freeze",
+          "chunk": "board-deck-q4#0",
+          "reason": "needs restricted clearance"
+        },
+        {
+          "user": "asha",
+          "query": "Q4 revenue and hiring freeze",
+          "chunk": "board-deck-q4#1",
+          "reason": "needs restricted clearance"
+        },
+        {
+          "user": "asha",
+          "query": "leave encashment rate",
+          "chunk": "salary-bands#2",
+          "reason": "needs confidential clearance"
+        },
+        {
+          "user": "asha",
+          "query": "leave encashment rate",
+          "chunk": "globex-leave#0",
+          "reason": "other tenant"
+        },
+        {
+          "user": "ravi",
+          "query": "how many leave days can I carry forward",
+          "chunk": "globex-leave#0",
+          "reason": "other tenant"
+        },
+        {
+          "user": "ravi",
+          "query": "salary band for level 3 engineers",
+          "chunk": "vendor-contracts#0",
+          "reason": "not on any allow list"
+        },
+        {
+          "user": "ravi",
+          "query": "what happened in the database outage",
+          "chunk": "postmortem-db-outage#0",
+          "reason": "not on any allow list"
+        },
+        {
+          "user": "ravi",
+          "query": "what happened in the database outage",
+          "chunk": "postmortem-db-outage#1",
+          "reason": "not on any allow list"
+        },
+        {
+          "user": "ravi",
+          "query": "admin credentials vault path",
+          "chunk": "postmortem-db-outage#1",
+          "reason": "not on any allow list"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,20 @@
+[
+  {
+    "entry": 2,
+    "user": "dev",
+    "chunk": "postmortem-db-outage#0",
+    "reason": "group explicitly denied"
+  },
+  {
+    "entry": 3,
+    "user": "lee",
+    "chunk": "leave-policy#0",
+    "reason": "other tenant"
+  },
+  {
+    "entry": 4,
+    "user": "meera",
+    "chunk": "acquisition-memo#0",
+    "reason": "document no longer exists in the source"
+  }
+]

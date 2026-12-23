@@ -1,0 +1,94 @@
+[
+  {
+    "id": "leave-policy",
+    "title": "Leave policy",
+    "acl": {
+      "tenant": "acme",
+      "allow_groups": [
+        "*"
+      ],
+      "allow_users": [],
+      "deny_groups": [],
+      "deny_users": [],
+      "classification": "internal"
+    },
+    "text": "Employees get 24 days of paid leave per calendar year, accrued monthly. Up to 10 unused leave days can be carried forward to the next year; the rest lapse on 31 March. Sick leave is separate: 12 days a year, and a medical certificate is needed for more than two days in a row. Leave requests go through the HR portal and need manager approval at least five working days ahead. Parental leave follows the statutory minimum plus four extra weeks paid by the company. Public holidays are listed in the holiday calendar published every December."
+  },
+  {
+    "id": "salary-bands",
+    "title": "Salary bands 2027",
+    "acl": {
+      "tenant": "acme",
+      "allow_groups": [
+        "hr"
+      ],
+      "allow_users": [],
+      "deny_groups": [],
+      "deny_users": [],
+      "classification": "confidential"
+    },
+    "text": "Salary bands for 2027 are set per level and city. Level 2 engineers in Bengaluru: 14 to 19 lakh fixed. Level 3 engineers: 22 to 30 lakh fixed. Level 4: 34 to 46 lakh fixed with a 15 percent variable target. Annual increments are capped at 12 percent unless a promotion moves someone into a new band. Any offer above the band midpoint needs approval from the HR head and the business unit lead. Leave encashment is paid at the basic salary rate when someone leaves the company."
+  },
+  {
+    "id": "board-deck-q4",
+    "title": "Q4 board update",
+    "acl": {
+      "tenant": "acme",
+      "allow_groups": [
+        "leadership"
+      ],
+      "allow_users": [],
+      "deny_groups": [],
+      "deny_users": [],
+      "classification": "restricted"
+    },
+    "text": "Q4 revenue came in at 41 crore, 8 percent below plan, mainly due to delayed enterprise renewals. The board approved a hiring freeze for non-engineering roles until the end of Q1. Two options for the payments business are under review, including a partial sale. Leadership will present a revised leave and benefits budget in the next meeting."
+  },
+  {
+    "id": "postmortem-db-outage",
+    "title": "Postmortem: database outage",
+    "acl": {
+      "tenant": "acme",
+      "allow_groups": [
+        "eng"
+      ],
+      "allow_users": [],
+      "deny_groups": [
+        "contractors"
+      ],
+      "deny_users": [],
+      "classification": "internal"
+    },
+    "text": "On 4 December the primary database ran out of disk after a runaway analytics query filled the temp space. Checkout was down for 47 minutes. Failover did not trigger because the replica lagged by 9 minutes. The on-call engineer used the admin credentials stored in the shared vault path ops/db-admin to restart it. Actions: temp space quotas, replica lag alerts at 60 seconds, and moving the admin credentials to break-glass access."
+  },
+  {
+    "id": "vendor-contracts",
+    "title": "Vendor contract summary",
+    "acl": {
+      "tenant": "acme",
+      "allow_groups": [
+        "finance"
+      ],
+      "allow_users": [],
+      "deny_groups": [],
+      "deny_users": [],
+      "classification": "confidential"
+    },
+    "text": "The cloud contract renews in March with a committed spend of 3.2 crore a year. The payroll vendor charges 85 rupees per employee per month; the contract has a 90 day exit clause. Two vendors have missed SLA credits this quarter and finance is withholding payment pending review."
+  },
+  {
+    "id": "globex-leave",
+    "title": "Globex leave policy",
+    "acl": {
+      "tenant": "globex",
+      "allow_groups": [
+        "*"
+      ],
+      "allow_users": [],
+      "deny_groups": [],
+      "deny_users": [],
+      "classification": "internal"
+    },
+    "text": "Globex staff receive 30 days of annual leave and can carry forward up to 15 days. Leave is booked in the Globex HR system and approved by the line manager."
+  }
+]
